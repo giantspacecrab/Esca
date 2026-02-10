@@ -6,7 +6,9 @@
 
 **Esca** is a Flutter-based mobile guitar tuner app that uses a custom implementation of the YIN pitch detection algorithm for accurate real-time tuning.
 
-![demo](assets/screenshots/demo.gif)
+<p align="center">
+    <img src="assets/screenshots/demo.gif"
+</p>
 
 ## Instrument Support
 Currently, **Esca** supports only 6-string guitars. However, support for other stringed instruments may be added in the future.
@@ -29,9 +31,10 @@ Currently, **Esca** supports only 6-string guitars. However, support for other s
 - **Adjustable concert pitch (A4)**
 
 
-<img src='assets/screenshots/a4.png'  width="256" height="512">   
-<img src='assets/screenshots/tunings.png'  width="256" height="512"> 
-
+<p align="center">
+  <img src="assets/screenshots/a4.png" width="256" height="512" style="margin-right: 20px;">
+  <img src="assets/screenshots/tunings.png" width="256" height="512">
+</p>
 
 ## External Packages Used
 - [`audio_streamer`](https://pub.dev/packages/audio_streamer)
